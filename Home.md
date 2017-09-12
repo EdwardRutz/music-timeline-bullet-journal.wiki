@@ -2,7 +2,8 @@
 
 Welcome to the music-timeline-bullet-journal wiki!
 
-### Status: Under development
+### Project Status: 
+- Under development
 
 ### Contents
 - Installation
