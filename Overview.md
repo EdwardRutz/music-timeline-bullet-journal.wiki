@@ -15,6 +15,12 @@ Create a soundtrack of your life with a music timeline using the Timeline-Bullet
 ### Specifications
 - Technology Used: AngularJS, SASS, Bootstrap,jQuery, NPM, Grunt.
 - APIs: Spotify
+- User authentication for the site.
+- Add songs, dates and journal entries about why the song is meaningful.
+- Save data, provide a way to backup and transfer data.
+- Add album art, edit, delete and format information.
+- Display information in a useful and visually meaningful way.
+- Export timelines.
 
 ### My Goals
   - Build a SPA website using AngularJS.
